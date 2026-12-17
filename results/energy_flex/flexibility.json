@@ -1,0 +1,54 @@
+[
+  {
+    "archetype": "residential",
+    "mean_load_kw": 0.8624259427129647,
+    "hvac_share_pct": 27.36393418900458,
+    "controllable_power_pct": 596.1782856695637,
+    "battery_hours": 15.653517979216346,
+    "pv_share_pct": 8.839707024500848,
+    "price_spread_p95_p5": 3.818181818181818,
+    "high_price_hours_pct": 16.671132148492156,
+    "hvac_cv": 0.9413995045244685,
+    "h1_cost_ratio_mean": 1.0057899800807157,
+    "h1_saving_pct": -0.578998008071574
+  },
+  {
+    "archetype": "office",
+    "mean_load_kw": 108.51116829549827,
+    "hvac_share_pct": 45.0,
+    "controllable_power_pct": 76.99999999999999,
+    "battery_hours": 2.0,
+    "pv_share_pct": 0.0,
+    "price_spread_p95_p5": 3.818181818181818,
+    "high_price_hours_pct": 16.6673791914269,
+    "hvac_cv": 0.41555433383395474,
+    "h1_cost_ratio_mean": 0.9694109723487059,
+    "h1_saving_pct": 3.058902765129412
+  },
+  {
+    "archetype": "commercial",
+    "mean_load_kw": 64.6252339218788,
+    "hvac_share_pct": 35.444747907374285,
+    "controllable_power_pct": 71.26684874442456,
+    "battery_hours": 2.0,
+    "pv_share_pct": 0.0,
+    "price_spread_p95_p5": 3.818181818181818,
+    "high_price_hours_pct": 16.6673791914269,
+    "hvac_cv": 0.627546551309891,
+    "h1_cost_ratio_mean": 0.9301155423885167,
+    "h1_saving_pct": 6.988445761148332
+  },
+  {
+    "archetype": "mixed-use",
+    "mean_load_kw": 265.7114223191256,
+    "hvac_share_pct": 33.856757033228504,
+    "controllable_power_pct": 70.31405421993709,
+    "battery_hours": 2.0,
+    "pv_share_pct": 0.0,
+    "price_spread_p95_p5": 3.818181818181818,
+    "high_price_hours_pct": 16.6673791914269,
+    "hvac_cv": 0.5147611629408826,
+    "h1_cost_ratio_mean": 0.9746227459287019,
+    "h1_saving_pct": 2.5377254071298094
+  }
+]
